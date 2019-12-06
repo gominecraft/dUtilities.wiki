@@ -1,8 +1,6 @@
 ### Intended Functionality
 
-* Permanent Bans
-  * /ban <player>
-* Temporary bans
-  * /ban <player> t:1d
-* IP-bans
-  * /banip <player> [length]
+* Permanent and Temporary UUID-based bans:
+  * /ban <player> [time]
+* Permanent and Temporary IP-bans
+  * /banip <player> [time]
